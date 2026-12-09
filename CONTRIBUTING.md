@@ -19,7 +19,7 @@ Before raising a pull-request, please read and follow this checklist:
 
 ## Submitting a pull request
 
-1. Please read our [Code of Conduct](CODE-OF-CONDUCT.md) and [License](LICENSE.txt) before contributing.
+1. Please read our [Code of Conduct](CODE-OF-CONDUCT.md) and [License](NO.LOGIN.BINARY.LICENSE.QTI.txt) before contributing.
 1. [Fork](https://github.com/qualcomm/qtee-tas/fork) and clone the repository.
     
     ```bash
